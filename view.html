@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Digital - UndanganKita</title>
+    <meta name="description" content="Undangan digital modern, elegan dan responsif">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&family=Inter:wght@300;400;500&family=Lora:ital@0;1&family=Noto+Sans+JP:wght@300;400;500&family=Raleway:wght@300;400;500&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- Swiper JS -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-gray-50 font-poppins">
+    <!-- Cover Section -->
+    <div id="cover-section" class="cover-section">
+        <div class="text-center text-white px-4">
+            <h2 class="text-xl font-medium mb-2 font-playfair" id="cover-type">Undangan</h2>
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 font-playfair" id="cover-name">Nama</h1>
+            <p class="text-lg mb-8">Kepada Bpk/Ibu/Saudara/i,</p>
+            <button id="open-invitation" class="bg-rose-500 hover:bg-rose-600 text-white font-medium py-3 px-6 rounded-lg transition shadow-lg hover:shadow-xl">
+                Buka Undangan
+            </button>
+        </div>
+    </div>
+    
+    <!-- Back Button -->
+    <a href="index.html" class="fixed top-4 left-4 z-50 bg-white hover:bg-gray-100 text-gray-800 rounded-full w-12 h-12 flex items-center justify-center shadow-lg">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+        </svg>
+    </a>
+    
+    <!-- Invitation Container -->
+    <div id="invitation-container" class="min-h-screen">
+        <!-- Invitation content will be dynamically loaded here -->
+    </div>
+    
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+    <script src="js/templates.js"></script>
+    <script src="js/view.js"></script>
+</body>
+</html>

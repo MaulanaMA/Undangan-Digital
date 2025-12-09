@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UndanganKita - Platform Undangan Digital Modern</title>
+    <meta name="description" content="Platform pembuatan undangan digital modern, elegan dan responsif untuk pernikahan dan wisuda">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&family=Inter:wght@300;400;500&family=Lora:ital@0;1&family=Noto+Sans+JP:wght@300;400;500&family=Raleway:wght@300;400;500&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <!-- Swiper JS -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-gray-50 font-poppins">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-gray-800 flex items-center">
+                <span class="text-rose-500">Undangan</span><span>Kita</span>
+            </a>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#" class="text-gray-600 hover:text-rose-500 transition">Beranda</a></li>
+                    <li><a href="#themes" class="text-gray-600 hover:text-rose-500 transition">Tema</a></li>
+                    <li><a href="#how-it-works" class="text-gray-600 hover:text-rose-500 transition">Cara Kerja</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-16 md:py-24 bg-gradient-to-br from-rose-50 to-rose-100">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6 text-gray-800">Buat Undangan Digital Elegan dalam Hitungan Menit</h1>
+                    <p class="text-lg text-gray-600 mb-8">Platform pembuatan undangan digital modern untuk pernikahan dan wisuda. Tanpa login, tanpa ribet, langsung pakai!</p>
+                    <a href="#themes" class="bg-rose-500 hover:bg-rose-600 text-white font-medium py-3 px-6 rounded-lg transition shadow-lg hover:shadow-xl inline-flex items-center">
+                        Buat Undangan Sekarang
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M10.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L12.586 11H5a1 1 0 110-2h7.586l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="md:w-1/2" data-aos="fade-left">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1169&q=80" alt="Undangan Digital" class="rounded-lg shadow-xl w-full">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800" data-aos="fade-up">Cara Kerja</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-rose-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-rose-500 text-2xl font-bold">1</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Pilih Tema</h3>
+                    <p class="text-gray-600">Pilih tema undangan yang sesuai dengan kebutuhan Anda</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-rose-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-rose-500 text-2xl font-bold">2</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Edit Konten</h3>
+                    <p class="text-gray-600">Isi data undangan melalui editor sidebar interaktif</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-rose-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-rose-500 text-2xl font-bold">3</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Preview</h3>
+                    <p class="text-gray-600">Lihat hasil undangan secara real-time tanpa refresh</p>
+                </div>
+                <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="bg-rose-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-rose-500 text-2xl font-bold">4</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Bagikan</h3>
+                    <p class="text-gray-600">Generate QR code dan bagikan link undangan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Themes Section -->
+    <section id="themes" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-4 text-gray-800" data-aos="fade-up">Pilih Tema Undangan</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto" data-aos="fade-up">Tersedia berbagai pilihan tema elegan untuk undangan pernikahan dan wisuda</p>
+            
+            <!-- Theme Categories -->
+            <div class="flex justify-center mb-10">
+                <button id="btn-wedding" class="bg-rose-500 text-white px-6 py-2 rounded-l-lg focus:outline-none">Pernikahan</button>
+                <button id="btn-graduation" class="bg-gray-200 text-gray-700 px-6 py-2 rounded-r-lg focus:outline-none">Wisuda</button>
+            </div>
+            
+            <!-- Wedding Themes -->
+            <div id="wedding-themes" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Ivory Elegance -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Ivory Elegance" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 font-playfair text-gray-800">Ivory Elegance</h3>
+                        <p class="text-gray-600 mb-4">Tema pernikahan dengan nuansa Soft Ivory & Rose Gold yang elegan</p>
+                        <a href="javascript:void(0)" class="theme-select bg-rose-500 hover:bg-rose-600 text-white font-medium py-2 px-4 rounded transition w-full block text-center" data-theme="ivory-elegance">Pilih Tema</a>
+                    </div>
+                </div>
+                
+                <!-- Eucalyptus Modern -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Eucalyptus Modern" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 font-inter text-gray-800">Eucalyptus Modern</h3>
+                        <p class="text-gray-600 mb-4">Tema pernikahan dengan nuansa Navy, Silver & hijau eucalyptus</p>
+                        <a href="javascript:void(0)" class="theme-select bg-rose-500 hover:bg-rose-600 text-white font-medium py-2 px-4 rounded transition w-full block text-center" data-theme="eucalyptus-modern">Pilih Tema</a>
+                    </div>
+                </div>
+                
+                <!-- Sakura Minimalis -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1522673607200-164d1b3ce551?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Sakura Minimalis" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 font-noto text-gray-800">Sakura Minimalis</h3>
+                        <p class="text-gray-600 mb-4">Tema pernikahan dengan nuansa pastel pink dan ornamen sakura</p>
+                        <a href="javascript:void(0)" class="theme-select bg-rose-500 hover:bg-rose-600 text-white font-medium py-2 px-4 rounded transition w-full block text-center" data-theme="sakura-minimalis">Pilih Tema</a>
+                    </div>
+                </div>
+                
+                <!-- Batik Tradisional -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Batik Tradisional" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 font-poppins text-gray-800">Batik Tradisional</h3>
+                        <p class="text-gray-600 mb-4">Tema pernikahan dengan nuansa coklat batik dan ornamen wayang</p>
+                        <a href="javascript:void(0)" class="theme-select bg-rose-500 hover:bg-rose-600 text-white font-medium py-2 px-4 rounded transition w-full block text-center" data-theme="batik-tradisional">Pilih Tema</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Graduation Themes (Hidden by default) -->
+            <div id="graduation-themes" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 hidden">
+                <!-- Prestige -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Prestige" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 font-playfair text-gray-800">Prestige</h3>
+                        <p class="text-gray-600 mb-4">Tema wisuda dengan nuansa Maroon & Gold yang elegan</p>
+                        <a href="javascript:void(0)" class="theme-select bg-rose-500 hover:bg-rose-600 text-white font-medium py-2 px-4 rounded transition w-full block text-center" data-theme="prestige">Pilih Tema</a>
+                    </div>
+                </div>
+                
+                <!-- Formal -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Formal" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 font-nunito text-gray-800">Formal</h3>
+                        <p class="text-gray-600 mb-4">Tema wisuda dengan nuansa Navy, Silver & Putih yang formal</p>
+                        <a href="javascript:void(0)" class="theme-select bg-rose-500 hover:bg-rose-600 text-white font-medium py-2 px-4 rounded transition w-full block text-center" data-theme="formal">Pilih Tema</a>
+                    </div>
+                </div>
+                
+                <!-- Minimal -->
+                <div class="bg-white rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1627556704302-624286467c65?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Minimal" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 font-inter text-gray-800">Minimal</h3>
+                        <p class="text-gray-600 mb-4">Tema wisuda dengan nuansa Abu soft & putih bersih yang minimalis</p>
+                        <a href="javascript:void(0)" class="theme-select bg-rose-500 hover:bg-rose-600 text-white font-medium py-2 px-4 rounded transition w-full block text-center" data-theme="minimal">Pilih Tema</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold mb-4">UndanganKita</h3>
+                    <p class="text-gray-400 max-w-md">Platform pembuatan undangan digital modern, elegan, dan responsif untuk pernikahan dan wisuda.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Navigasi</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Beranda</a></li>
+                        <li><a href="#themes" class="text-gray-400 hover:text-white transition">Tema</a></li>
+                        <li><a href="#how-it-works" class="text-gray-400 hover:text-white transition">Cara Kerja</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 UndanganKita. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode.js/qrcode.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+        
+        // Theme Toggle
+        document.getElementById('btn-wedding').addEventListener('click', function() {
+            document.getElementById('wedding-themes').classList.remove('hidden');
+            document.getElementById('graduation-themes').classList.add('hidden');
+            document.getElementById('btn-wedding').classList.add('bg-rose-500', 'text-white');
+            document.getElementById('btn-wedding').classList.remove('bg-gray-200', 'text-gray-700');
+            document.getElementById('btn-graduation').classList.add('bg-gray-200', 'text-gray-700');
+            document.getElementById('btn-graduation').classList.remove('bg-rose-500', 'text-white');
+        });
+        
+        document.getElementById('btn-graduation').addEventListener('click', function() {
+            document.getElementById('wedding-themes').classList.add('hidden');
+            document.getElementById('graduation-themes').classList.remove('hidden');
+            document.getElementById('btn-graduation').classList.add('bg-rose-500', 'text-white');
+            document.getElementById('btn-graduation').classList.remove('bg-gray-200', 'text-gray-700');
+            document.getElementById('btn-wedding').classList.add('bg-gray-200', 'text-gray-700');
+            document.getElementById('btn-wedding').classList.remove('bg-rose-500', 'text-white');
+        });
+        
+        // Theme Selection
+        document.querySelectorAll('.theme-select').forEach(button => {
+            button.addEventListener('click', function() {
+                const theme = this.getAttribute('data-theme');
+                localStorage.setItem('selectedTheme', theme);
+                window.location.href = 'editor.html';
+            });
+        });
+    </script>
+</body>
+</html>

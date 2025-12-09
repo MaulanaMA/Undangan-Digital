@@ -1,0 +1,129 @@
+/**
+ * UndanganKita - Main Stylesheet
+ * Modern, elegant, and responsive digital invitation platform
+ */
+
+/* Custom Fonts */
+.font-playfair { font-family: 'Playfair Display', serif; }
+.font-poppins { font-family: 'Poppins', sans-serif; }
+.font-inter { font-family: 'Inter', sans-serif; }
+.font-lora { font-family: 'Lora', serif; }
+.font-noto { font-family: 'Noto Sans JP', sans-serif; }
+.font-raleway { font-family: 'Raleway', sans-serif; }
+.font-nunito { font-family: 'Nunito', sans-serif; }
+
+/* Theme Colors */
+.bg-ivory { background-color: #FFFFF0; }
+.text-rosegold { color: #B76E79; }
+.bg-rosegold { background-color: #B76E79; }
+.text-navy { color: #0A1128; }
+.bg-navy { background-color: #0A1128; }
+.text-eucalyptus { color: #44A08D; }
+.bg-eucalyptus { background-color: #44A08D; }
+.text-sakura { color: #FFB7C5; }
+.bg-sakura { background-color: #FFB7C5; }
+.text-batik { color: #8B4513; }
+.bg-batik { background-color: #8B4513; }
+.text-maroon { color: #800000; }
+.bg-maroon { background-color: #800000; }
+.text-gold { color: #D4AF37; }
+.bg-gold { background-color: #D4AF37; }
+
+/* Sidebar Animation */
+.sidebar {
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+}
+.sidebar.open {
+    transform: translateX(0);
+}
+
+/* Falling Petals Animation for Sakura Theme */
+.petal {
+    position: absolute;
+    background-color: #FFB7C5;
+    border-radius: 150% 0 150% 0;
+    animation: falling 10s infinite linear;
+    z-index: 1;
+    opacity: 0.7;
+}
+@keyframes falling {
+    0% {
+        transform: translateY(-5vh) rotate(0deg);
+        opacity: 0.7;
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Image Upload Preview */
+.img-preview {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+/* QR Code Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+}
+.modal.open {
+    display: flex;
+}
+
+/* Swiper Gallery */
+.swiper {
+    width: 100%;
+    height: 300px;
+}
+.swiper-slide {
+    text-align: center;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Cover Section */
+.cover-section {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 1s ease-in-out;
+}
+.cover-section.hidden {
+    transform: translateY(-100%);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 640px) {
+    .swiper {
+        height: 200px;
+    }
+}
